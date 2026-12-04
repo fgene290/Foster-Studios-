@@ -1143,7 +1143,28 @@ nav a:hover {
     width: 100%;
   }
                  }
-  
+  /* FORCE HERO SIDE-BY-SIDE */
+.hero {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-visual {
+  flex: 0 0 40%;
+}
+
+@media (max-width: 400px) {
+  .hero {
+    flex-direction: column !important;
+  }
+  }
 </style>
   
 <section id="customer-account" class="order-section">
