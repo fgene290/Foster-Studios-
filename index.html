@@ -409,37 +409,34 @@ footer p { color: var(--muted); }
   
 /* FOSTER STUDIO LOGO AND HERO LAYOUT */
 .hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(180px, 280px);
-  align-items: center;
-  gap: 25px;
-  min-height: 500px;
+  display: grid !important;
+  grid-template-columns: 55% 45% !important;
+  align-items: center !important;
+  gap: 0 !important;
+  padding: 45px 3% !important;
 }
 
 .hero-content {
   min-width: 0;
 }
 
+.hero h1 {
+  font-size: clamp(24px, 4vw, 48px);
+}
+
 .hero-visual {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   min-width: 0;
-  background: transparent;
-  box-shadow: none;
 }
 
 .main-logo {
-  display: block;
   width: 100%;
-  max-width: 280px;
+  max-width: 220px;
   height: auto;
-  object-fit: contain;
 }
 
 @media (max-width: 400px) {
   .hero {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr !important;
   }
   }
 
