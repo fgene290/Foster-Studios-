@@ -1220,6 +1220,24 @@ nav a:hover {
   background: transparent !important;
   box-shadow: none !important;
   }
+  /* KEEP LOGO BESIDE HERO TEXT */
+@media (min-width: 401px) {
+  .hero {
+    display: grid !important;
+    grid-template-columns: 1fr 280px !important;
+    align-items: center !important;
+  }
+
+  .hero-visual {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .hero-content {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  }
 </style>
   
 <section id="customer-account" class="order-section">
