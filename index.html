@@ -585,6 +585,30 @@ footer .footer-links a:hover {
     grid-template-columns: 1fr;
   }
   }
+  /* FINAL HERO LAYOUT */
+.hero {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.2fr) minmax(250px, 0.8fr) !important;
+  align-items: center !important;
+  gap: 35px !important;
+}
+
+.hero-content {
+  min-width: 0;
+}
+
+.hero-visual {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 400px) {
+  .hero {
+    grid-template-columns: 1fr !important;
+  }
+  }
 </style>
   
 </head>
@@ -639,7 +663,8 @@ footer .footer-links a:hover {
   <div class="hero-visual">
     <div class="hero-logo">F<span>+</span></div>
   </div>
-        </section>
+    
+</section>
   
 
 <section id="services" class="services">
